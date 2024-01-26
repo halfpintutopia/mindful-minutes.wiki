@@ -80,6 +80,7 @@ INSTALLED APPS = [
     "allauth.account",
     'allauth.socialaccount',
 ]
+```
 
 3. Ensure you have created a superuser and login to your `/admin` page.
 
